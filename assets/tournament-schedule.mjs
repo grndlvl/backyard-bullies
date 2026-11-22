@@ -86,7 +86,7 @@ export function buildCalendar(events, generatedAt = new Date()) {
     "METHOD:PUBLISH",
     "X-WR-CALNAME:Backyard Bullies 2026-27 Tournaments",
   ];
-  for (const event of events.filter((event) => !event.types.includes("rest"))) {
+  for (const event of events.filter((event) => !event.canceled && !event.types.includes("rest"))) {
     const end = new Date(`${event.end}T00:00:00Z`);
     end.setUTCDate(end.getUTCDate() + 1);
     const slug = event.name
@@ -137,6 +137,7 @@ export function readSchedule(table) {
       travel,
       minutes: travelMinutes(travel),
       kind: row.dataset.tournamentKind,
+      canceled: row.dataset.tournamentStatus === "canceled",
       types: row.dataset.tournamentTypes.split(" "),
     };
   });
@@ -273,8 +274,12 @@ function initializeSchedule() {
         month.hidden = true;
       });
     }
-    const count = selection.filter((event) => !event.types.includes("rest")).length;
+    const count = selection.filter(
+      (event) => !event.canceled && !event.types.includes("rest"),
+    ).length;
     status.textContent = `Showing ${selection.length} of ${events.length} schedule entries · ${count} tournament${count === 1 ? "" : "s"} to export`;
+    const canceledCount = selection.filter((event) => event.canceled).length;
+    if (canceledCount) status.textContent += ` · ${canceledCount} canceled`;
     if (sort !== "date")
       status.textContent +=
         sort === "distance-asc" ? " · Shortest travel first" : " · Longest travel first";

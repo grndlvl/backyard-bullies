@@ -80,6 +80,15 @@ test("calendar excludes rest and keeps event identifiers stable across exports",
   assert.equal((buildCalendar([rest]).match(/BEGIN:VEVENT/g) || []).length, 0);
 });
 
+test("canceled tournaments remain filterable but never become calendar events", () => {
+  const canceled = { ...event, name: "Canceled Tournament", canceled: true };
+  assert.deepEqual(selectEvents([event, canceled], ["first-year"]), [event, canceled]);
+  const calendar = buildCalendar([event, canceled]);
+  assert.equal((calendar.match(/BEGIN:VEVENT/g) || []).length, 1);
+  assert.doesNotMatch(calendar, /SUMMARY:Canceled Tournament/);
+  assert.equal((buildCalendar([canceled]).match(/BEGIN:VEVENT/g) || []).length, 0);
+});
+
 test("ICS escapes text, uses CRLF, and folds UTF-8 without breaking characters", () => {
   const name = "Équipe 🏆 ".repeat(15) + ", A; B\\C\nNew line";
   const calendar = buildCalendar([{ ...event, name }]);

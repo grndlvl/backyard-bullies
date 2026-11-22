@@ -39,6 +39,7 @@ Tentative working schedule, October 2026–February 2027. Dates and club attenda
 | Nov. 14, 2026 | Open weekend | — | — | — | Rest |
 | Nov. 28, 2026 | Parkview Thanksgiving Tournament | Parkview HS | GA | ~2 hr 20 min | Hammer GAUSA |
 | Dec. 5, 2026 | Ninety Six Open | Ninety Six | SC | ~1 hr 30 min | Palmetto SCUSA |
+| Dec. 6, 2026 | ~~Life U Kid 1st Year~~ — Canceled | Life University | GA | ~2 hr 15 min | 1st Year GAUSA |
 | Dec. 12, 2026 | Iron Tiger Rumble | Darlington School | GA | ~2 hr 45 min | Hammer / 1st Year GAUSA |
 | Dec. 19, 2026 | Grizzly Jr. Grappler | Creekview HS | GA | ~2 hr 35 min | Open / 1st Year GAUSA |
 | Dec. 26, 2026 | Open weekend | — | — | — | Rest |
@@ -65,11 +66,11 @@ Priority events:
 - 1st Year: Iron Tiger Rumble; Grizzly Jr. Grappler; Villa Rica 1st Year; John Wayne Memorial 1st Year; Beginner's Bash.
 - Protected: Preseason Nationals; Kids Folkstyle Nationals; GA State Qualifiers; Kids / Girls State; Palmetto League Championship.
 
-**Canceled — December 6, 2026:** The Life U Kid 1st Year Tournament has been canceled and removed from the team schedule, priority-event list, PDF, and ICS downloads.
+**Canceled — December 6, 2026:** The Life U Kid 1st Year Tournament has been canceled. It remains visible as a muted, struck-through entry labeled “Canceled” on the website, TV schedule, and PDF. It is excluded from priority-event lists and ICS downloads. The schedule has 21 entries: 16 active tournaments, 1 canceled tournament, and 4 rest entries.
 
 [Download the updated 2026–27 tournament schedule (PDF)](https://www.backyardbullies-wc.com/2026-27-tournament-schedule.pdf).
 
-[Download all 16 tournaments as an ICS calendar](https://www.backyardbullies-wc.com/2026-27-tournament-schedule.ics). Entries are all-day and tentative; open weekends are excluded. Calendar downloads are snapshots, not live subscriptions. On the website, expand the collapsed type fieldset to select multiple types; events matching any selected type are shown. Sort using the Date and Distance table headers (or the sort selector inside the table on phones), then download the matching tournaments as an ICS file. Filters include GA USAW and Protected events as well as the listed event types. Travel-time ranges sort by their midpoint; unknown times and rest entries appear last. Existing text under Scheduling Priorities & Rules and Priority Events, at the bottom of the tournament block, links directly to filtered lists. Filter and sort selections are preserved in shareable URLs and browser history.
+[Download all 16 active tournaments as an ICS calendar](https://www.backyardbullies-wc.com/2026-27-tournament-schedule.ics). Entries are all-day and tentative; open weekends and canceled tournaments are excluded. Calendar downloads are snapshots, not live subscriptions. On the website, expand the collapsed type fieldset to select multiple types; events matching any selected type are shown. Sort using the Date and Distance table headers (or the sort selector inside the table on phones), then download the matching tournaments as an ICS file. Filters include GA USAW and Protected events as well as the listed event types. Travel-time ranges sort by their midpoint; unknown times and rest entries appear last. Existing text under Scheduling Priorities & Rules and Priority Events, at the bottom of the tournament block, links directly to filtered lists. Filter and sort selections are preserved in shareable URLs and browser history.
 
 January 31: North Paulding Hammer is the primary club selection; Beginner's Bash remains available as the 1st-Year option.
 
@@ -99,7 +100,7 @@ Backyard Bullies offers five 12-month business sponsorship levels. Every level i
 - Platinum Sponsor — $2,500; also includes a large gym-banner logo, office banner, priority recognition-sign placement, and logo visibility at tournaments
 - Diamond Sponsor — $5,000; the maximum-impact level, including all Platinum visibility plus a logo on the gym's main window
 
-Over the past season, Backyard Bullies athletes and coaches attended tournaments, camps, and training events across Illinois, Colorado, Washington, Pennsylvania, Utah, North Dakota, Iowa, North Carolina, South Carolina, and Bahrain. At the 2026 Beach Wrestling World Championships in Katerini, Greece, Esperanza Huitron placed eighth in U20 Women 60 kg and Joel Faglier placed eleventh in Senior Men over 90 kg. On October 17, 2026, Joel won his UFC debut against Javad Mahjoub by second-round TKO at UFC Fight Night in Edmonton, improving his professional record to 7–0. Three wrestlers began college journeys at Brewton-Parker College, Emmanuel University, and Upper Iowa University, while six continued at Brewton-Parker, Emmanuel, Life University, Montreat College, and Sacred Heart University. One youth wrestler is ranked #29 in the USA Wrestling Future Olympian Rankings.
+Over the past season, Backyard Bullies athletes and coaches attended tournaments, camps, and training events across Illinois, Colorado, Washington, Pennsylvania, Utah, North Dakota, Iowa, North Carolina, South Carolina, and Bahrain. On October 17, 2026, Joel won his UFC debut against Javad Mahjoub by second-round TKO at UFC Fight Night in Edmonton, improving his professional record to 7–0. Three wrestlers began college journeys at Brewton-Parker College, Emmanuel University, and Upper Iowa University, while six continued at Brewton-Parker, Emmanuel, Life University, Montreat College, and Sacred Heart University. One youth wrestler is ranked #29 in the USA Wrestling Future Olympian Rankings.
 
 ## Podcast
 
