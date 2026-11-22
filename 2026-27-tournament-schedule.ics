@@ -62,20 +62,6 @@ TRANSP:TRANSPARENT
 URL:https://www.backyardbullies-wc.com/#tournament-schedule
 END:VEVENT
 BEGIN:VEVENT
-UID:bybwc-2026-12-06-life-u-kid-1st-year@backyardbullies-wc.com
-DTSTAMP:20261029T174436Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Life U Kid 1st Year
-LOCATION:Life University\, GA
-DESCRIPTION:Tentative working schedule. Type: 1st Year GAUSA. Estimated tra
- vel: ~2 hr 15 min. All-day entry\; confirm event times\, registration\, an
- d club attendance with coaches.
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-URL:https://www.backyardbullies-wc.com/#tournament-schedule
-END:VEVENT
-BEGIN:VEVENT
 UID:bybwc-2026-12-12-iron-tiger-rumble@backyardbullies-wc.com
 DTSTAMP:20261029T174436Z
 DTSTART;VALUE=DATE:20261212

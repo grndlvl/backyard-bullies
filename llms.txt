@@ -19,6 +19,8 @@ Backyard Bullies Wrestling Club was founded in 2023 by Coach Justin Boyden to bu
 
 Programs are by experience level and open to wrestlers of every age.
 
+**Thanksgiving Day closure — Thursday, November 26, 2026:** The gym will be closed. No wrestling practice; all classes are canceled, including Intermediate, Girls Program, and Advanced Competition Team. The regular weekly times below do not apply on November 26.
+
 - Beginners Program — Monday, Wednesday, Friday at 5:00 PM
 - Intermediate Program — Monday & Wednesday at 6:00 PM; Tuesday, Thursday & Friday at 5:00 PM
 - Girls Program — Tuesday & Thursday at 6:00–7:15 PM
@@ -37,7 +39,6 @@ Tentative working schedule, October 2026–February 2027. Dates and club attenda
 | Nov. 14, 2026 | Open weekend | — | — | — | Rest |
 | Nov. 28, 2026 | Parkview Thanksgiving Tournament | Parkview HS | GA | ~2 hr 20 min | Hammer GAUSA |
 | Dec. 5, 2026 | Ninety Six Open | Ninety Six | SC | ~1 hr 30 min | Palmetto SCUSA |
-| Dec. 6, 2026 | Life U Kid 1st Year | Life University | GA | ~2 hr 15 min | 1st Year GAUSA |
 | Dec. 12, 2026 | Iron Tiger Rumble | Darlington School | GA | ~2 hr 45 min | Hammer / 1st Year GAUSA |
 | Dec. 19, 2026 | Grizzly Jr. Grappler | Creekview HS | GA | ~2 hr 35 min | Open / 1st Year GAUSA |
 | Dec. 26, 2026 | Open weekend | — | — | — | Rest |
@@ -61,14 +62,14 @@ Scheduling rules: Maximum 1 tournament per weekend. At least 1 completely open w
 Priority events:
 
 - Hammer Series: Parkview Thanksgiving Tournament; Iron Tiger Rumble; Goldmine Classic; Van Epps Memorial; North Paulding Hammer.
-- 1st Year: Life U Kid 1st Year; Iron Tiger Rumble; Grizzly Jr. Grappler; Villa Rica 1st Year; John Wayne Memorial 1st Year; Beginner's Bash.
+- 1st Year: Iron Tiger Rumble; Grizzly Jr. Grappler; Villa Rica 1st Year; John Wayne Memorial 1st Year; Beginner's Bash.
 - Protected: Preseason Nationals; Kids Folkstyle Nationals; GA State Qualifiers; Kids / Girls State; Palmetto League Championship.
 
-These are planning rules for a tentative schedule; December 5–6 has two listed events and club attendance needs confirmation.
+**Canceled — December 6, 2026:** The Life U Kid 1st Year Tournament has been canceled and removed from the team schedule, priority-event list, PDF, and ICS downloads.
 
-[Download the original 2026–27 tournament schedule (PDF)](https://www.backyardbullies-wc.com/2026-27-tournament-schedule.pdf).
+[Download the updated 2026–27 tournament schedule (PDF)](https://www.backyardbullies-wc.com/2026-27-tournament-schedule.pdf).
 
-[Download all 17 tournaments as an ICS calendar](https://www.backyardbullies-wc.com/2026-27-tournament-schedule.ics). Entries are all-day and tentative; open weekends are excluded. Calendar downloads are snapshots, not live subscriptions. On the website, expand the collapsed type fieldset to select multiple types; events matching any selected type are shown. Sort using the Date and Distance table headers (or the sort selector inside the table on phones), then download the matching tournaments as an ICS file. Filters include GA USAW and Protected events as well as the listed event types. Travel-time ranges sort by their midpoint; unknown times and rest entries appear last. Existing text under Scheduling Priorities & Rules and Priority Events, at the bottom of the tournament block, links directly to filtered lists. Filter and sort selections are preserved in shareable URLs and browser history.
+[Download all 16 tournaments as an ICS calendar](https://www.backyardbullies-wc.com/2026-27-tournament-schedule.ics). Entries are all-day and tentative; open weekends are excluded. Calendar downloads are snapshots, not live subscriptions. On the website, expand the collapsed type fieldset to select multiple types; events matching any selected type are shown. Sort using the Date and Distance table headers (or the sort selector inside the table on phones), then download the matching tournaments as an ICS file. Filters include GA USAW and Protected events as well as the listed event types. Travel-time ranges sort by their midpoint; unknown times and rest entries appear last. Existing text under Scheduling Priorities & Rules and Priority Events, at the bottom of the tournament block, links directly to filtered lists. Filter and sort selections are preserved in shareable URLs and browser history.
 
 January 31: North Paulding Hammer is the primary club selection; Beginner's Bash remains available as the 1st-Year option.
 

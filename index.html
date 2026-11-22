@@ -130,6 +130,16 @@
       { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "17:00", "closes": "20:00", "name": "Beginners, Intermediate & Advanced Competition" },
       { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "14:00", "closes": "16:00", "name": "Free CSRA Practice" }
     ],
+    "specialOpeningHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "validFrom": "2026-11-26",
+        "validThrough": "2026-11-26",
+        "opens": "00:00",
+        "closes": "00:00",
+        "name": "Thanksgiving Day — Gym closed; no wrestling practice"
+      }
+    ],
     "makesOffer": {
       "@type": "Offer",
       "name": "First 3 classes free",
@@ -302,7 +312,7 @@
     "description": "Tentative working schedule. Event dates and club attendance require confirmation. Open weekends are not tournament events.",
     "url": "https://www.backyardbullies-wc.com/#tournament-schedule",
     "itemListOrder": "https://schema.org/ItemListOrderAscending",
-    "numberOfItems": 17,
+    "numberOfItems": 16,
     "itemListElement": [
       {
         "@type": "ListItem",
@@ -401,29 +411,6 @@
         "position": 5,
         "item": {
           "@type": "SportsEvent",
-          "@id": "https://www.backyardbullies-wc.com/#tournament-2026-12-06-life-u-kid-1st-year",
-          "name": "Life U Kid 1st Year",
-          "sport": "Wrestling",
-          "startDate": "2026-12-06",
-          "endDate": "2026-12-06",
-          "description": "Tentative 2026–27 club tournament schedule. Type: 1st Year GAUSA. Estimated travel: ~2 hr 15 min. Confirm dates and club attendance with coaches.",
-          "url": "https://www.backyardbullies-wc.com/#tournament-schedule",
-          "location": {
-            "@type": "Place",
-            "name": "Life University",
-            "address": {
-              "@type": "PostalAddress",
-              "addressRegion": "GA",
-              "addressCountry": "US"
-            }
-          }
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 6,
-        "item": {
-          "@type": "SportsEvent",
           "@id": "https://www.backyardbullies-wc.com/#tournament-2026-12-12-iron-tiger-rumble",
           "name": "Iron Tiger Rumble",
           "sport": "Wrestling",
@@ -444,7 +431,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 7,
+        "position": 6,
         "item": {
           "@type": "SportsEvent",
           "@id": "https://www.backyardbullies-wc.com/#tournament-2026-12-19-grizzly-jr-grappler",
@@ -467,7 +454,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 8,
+        "position": 7,
         "item": {
           "@type": "SportsEvent",
           "@id": "https://www.backyardbullies-wc.com/#tournament-2026-12-27-villa-rica-1st-year",
@@ -490,7 +477,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 9,
+        "position": 8,
         "item": {
           "@type": "SportsEvent",
           "@id": "https://www.backyardbullies-wc.com/#tournament-2027-01-02-goldmine-classic",
@@ -513,7 +500,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 10,
+        "position": 9,
         "item": {
           "@type": "SportsEvent",
           "@id": "https://www.backyardbullies-wc.com/#tournament-2027-01-09-van-epps-memorial",
@@ -536,7 +523,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 11,
+        "position": 10,
         "item": {
           "@type": "SportsEvent",
           "@id": "https://www.backyardbullies-wc.com/#tournament-2027-01-16-john-wayne-memorial-1st-year",
@@ -559,7 +546,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 12,
+        "position": 11,
         "item": {
           "@type": "SportsEvent",
           "@id": "https://www.backyardbullies-wc.com/#tournament-2027-01-22-kids-folkstyle-nationals",
@@ -582,7 +569,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 13,
+        "position": 12,
         "item": {
           "@type": "SportsEvent",
           "@id": "https://www.backyardbullies-wc.com/#tournament-2027-01-31-north-paulding-hammer",
@@ -605,7 +592,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 14,
+        "position": 13,
         "item": {
           "@type": "SportsEvent",
           "@id": "https://www.backyardbullies-wc.com/#tournament-2027-01-31-beginner-s-bash",
@@ -628,7 +615,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 15,
+        "position": 14,
         "item": {
           "@type": "SportsEvent",
           "@id": "https://www.backyardbullies-wc.com/#tournament-2027-02-06-palmetto-league-championship",
@@ -651,7 +638,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 16,
+        "position": 15,
         "item": {
           "@type": "SportsEvent",
           "@id": "https://www.backyardbullies-wc.com/#tournament-2027-02-20-ga-state-qualifiers",
@@ -674,7 +661,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 17,
+        "position": 16,
         "item": {
           "@type": "SportsEvent",
           "@id": "https://www.backyardbullies-wc.com/#tournament-2027-02-27-kids-girls-state",
@@ -796,10 +783,25 @@
     </nav>
   </header>
 
-  <main id="main" tabindex="-1" class="focus:outline-none">
+  <main id="main" tabindex="-1" class="pt-16 focus:outline-none">
+
+    <aside id="club-alerts" aria-label="Club alerts" class="bg-ink-card border-b border-brand/40">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-5 grid sm:grid-cols-2 gap-5">
+        <div>
+          <p class="font-head font-700 uppercase text-brand mb-1">Thanksgiving Day closure</p>
+          <p class="text-sm text-slate-200"><strong class="text-white">Thursday, <time datetime="2026-11-26">November 26, 2026</time>:</strong> The gym will be closed. No wrestling practice.</p>
+          <a href="#schedule" class="inline-flex items-center min-h-6 mt-2 text-sm text-brand underline underline-offset-4">View class schedule</a>
+        </div>
+        <div>
+          <p class="font-head font-700 uppercase text-brand mb-1">Tournament canceled</p>
+          <p class="text-sm text-slate-200">The <strong class="text-white"><time datetime="2026-12-06">December 6, 2026</time> Life U Kid 1st Year Tournament</strong> has been canceled and removed from our team schedule.</p>
+          <a href="#tournament-schedule" class="inline-flex items-center min-h-6 mt-2 text-sm text-brand underline underline-offset-4">View updated tournament schedule</a>
+        </div>
+      </div>
+    </aside>
 
     <!-- ============ HERO ============ -->
-    <section id="home" class="relative pt-16">
+    <section id="home" class="relative">
       <img src="images/optimized/cover.webp" alt="Backyard Bullies wrestlers training on the mat" width="960" height="640" fetchpriority="high" class="absolute inset-0 w-full h-full object-cover" />
       <div class="absolute inset-0 hero-overlay"></div>
 
@@ -1082,9 +1084,10 @@
           <p class="font-head uppercase tracking-wide text-brand text-sm mb-4">Tentative working schedule</p>
           <h3 id="tournament-heading" class="font-display uppercase text-3xl sm:text-4xl mb-4">2026–27 Tournament Schedule</h3>
           <p class="text-slate-300 mb-6">Plan the season with us. Dates and club attendance are tentative; confirm plans with coaches before registering or traveling. Travel times are approximate.</p>
+          <p class="mb-6 border-l-4 border-brand pl-5 text-slate-200"><strong class="text-white">Canceled:</strong> The <time datetime="2026-12-06">December 6, 2026</time> Life U Kid 1st Year Tournament has been canceled and removed from our team schedule.</p>
           <div class="mb-6 space-y-3">
             <div class="flex flex-wrap gap-3">
-              <a href="/2026-27-tournament-schedule.pdf" download class="tournament-action">Download full schedule <span class="text-xs">(PDF, 130 KB)</span></a>
+              <a href="/2026-27-tournament-schedule.pdf" download class="tournament-action">Download full schedule <span class="text-xs">(PDF)</span></a>
               <a href="/2026-27-tournament-schedule.ics" download class="tournament-action">Download all tournaments <span class="text-xs">(ICS)</span></a>
             </div>
             <p class="text-sm text-slate-400">Calendar downloads use all-day entries because event times are not listed. Open weekends are excluded. Downloads are a snapshot; check back for schedule changes.</p>
@@ -1115,7 +1118,7 @@
             </details>
             <button type="button" id="tournament-export" class="tournament-action mt-4">Download selection (ICS)</button>
           </div>
-          <p class="text-sm text-slate-300 mb-3" id="tournament-status" role="status" aria-live="polite" aria-atomic="true">21 schedule entries · 17 tournaments</p>
+          <p class="text-sm text-slate-300 mb-3" id="tournament-status" role="status" aria-live="polite" aria-atomic="true">20 schedule entries · 16 tournaments</p>
           <p class="text-xs text-slate-400 mb-4">Hover, focus, or tap a type label for details. Press Escape or tap outside to close.</p>
           <div class="overflow-hidden rounded-xl border border-ink-line bg-ink-card">
             <table id="tournament-table" class="w-full text-left text-sm" aria-describedby="tournament-status">
@@ -1225,22 +1228,6 @@
                   <td class="hidden lg:table-cell px-3 py-3 align-top text-slate-300">SC</td>
                   <td class="hidden lg:table-cell px-3 py-3 align-top text-slate-300">~1 hr 30 min</td>
                   <td class="hidden lg:table-cell px-3 py-3 align-top text-slate-300"><button type="button" class="tournament-type" aria-label="About Palmetto SCUSA" aria-describedby="tournament-tip-palmetto" data-tournament-tooltip="tournament-tip-palmetto"><span aria-hidden="true">🌴</span> <span>Palmetto SCUSA</span></button></td>
-                </tr>
-                <tr data-tournament-types="first-year gausa" data-tournament-kind="1st Year GAUSA" class="tournament-entry border-t border-ink-line">
-                  <th scope="row" class="px-3 sm:px-4 py-3 align-top font-head font-normal text-base text-brand"><time datetime="2026-12-06" class="whitespace-nowrap">Dec. 6</time><span class="tournament-year block text-xs text-slate-400" hidden>2026</span></th>
-                  <td class="px-3 sm:px-4 py-3 align-top">
-                    <p class="font-semibold text-white">Life U Kid 1st Year</p>
-                    <dl class="lg:hidden text-xs text-slate-300 mt-2 space-y-1">
-                      <div><dt class="inline text-slate-400">Location: </dt><dd class="inline">Life University</dd></div>
-                      <div><dt class="inline text-slate-400">State: </dt><dd class="inline">GA</dd></div>
-                      <div><dt class="inline text-slate-400">Distance: </dt><dd class="inline">~2 hr 15 min (est. travel)</dd></div>
-                      <div><dt class="inline text-slate-400">Type: </dt><dd class="inline"><button type="button" class="tournament-type" aria-label="About 1st Year GAUSA" aria-describedby="tournament-tip-first-year" data-tournament-tooltip="tournament-tip-first-year"><span aria-hidden="true">🥇</span> <span>1st Year GAUSA</span></button></dd></div>
-                    </dl>
-                  </td>
-                  <td class="hidden lg:table-cell px-3 py-3 align-top text-slate-300">Life University</td>
-                  <td class="hidden lg:table-cell px-3 py-3 align-top text-slate-300">GA</td>
-                  <td class="hidden lg:table-cell px-3 py-3 align-top text-slate-300">~2 hr 15 min</td>
-                  <td class="hidden lg:table-cell px-3 py-3 align-top text-slate-300"><button type="button" class="tournament-type" aria-label="About 1st Year GAUSA" aria-describedby="tournament-tip-first-year" data-tournament-tooltip="tournament-tip-first-year"><span aria-hidden="true">🥇</span> <span>1st Year GAUSA</span></button></td>
                 </tr>
                 <tr data-tournament-types="hammer first-year gausa" data-tournament-kind="Hammer / 1st Year GAUSA" class="tournament-entry border-t border-ink-line">
                   <th scope="row" class="px-3 sm:px-4 py-3 align-top font-head font-normal text-base text-brand"><time datetime="2026-12-12" class="whitespace-nowrap">Dec. 12</time><span class="tournament-year block text-xs text-slate-400" hidden>2026</span></th>
@@ -1500,13 +1487,13 @@
                 <li>At least 1 completely open weekend each month.</li>
                 <li><a href="?tournament-type=national#tournament-schedule" data-tournament-link class="inline-flex items-center min-h-6 text-brand underline underline-offset-4">National</a>, <a href="?tournament-type=qualifier#tournament-schedule" data-tournament-link class="inline-flex items-center min-h-6 text-brand underline underline-offset-4">Qualifier</a>, and <a href="?tournament-type=state#tournament-schedule" data-tournament-link class="inline-flex items-center min-h-6 text-brand underline underline-offset-4">State</a> events are protected.</li>
               </ul>
-              <p class="mt-4 text-slate-400">These are the planning rules for the tentative schedule. December 5–6 has two listed events; the open-weekend conflicts below also need confirmation.</p>
+              <p class="mt-4 text-slate-400">These are the planning rules for the tentative schedule. The open-weekend conflicts below still need confirmation.</p>
             </div>
             <div>
               <h4 class="font-head font-bold uppercase text-xl text-white mb-3">Priority Events</h4>
               <dl class="space-y-3">
                 <div><dt class="font-semibold text-brand"><a href="?tournament-type=hammer#tournament-schedule" data-tournament-link class="inline-flex items-center min-h-6 underline underline-offset-4">Hammer Series</a></dt><dd>Parkview Thanksgiving Tournament; Iron Tiger Rumble; Goldmine Classic; Van Epps Memorial; North Paulding Hammer.</dd></div>
-                <div><dt class="font-semibold text-brand"><a href="?tournament-type=first-year#tournament-schedule" data-tournament-link class="inline-flex items-center min-h-6 underline underline-offset-4">1st Year</a></dt><dd>Life U Kid 1st Year; Iron Tiger Rumble; Grizzly Jr. Grappler; Villa Rica 1st Year; John Wayne Memorial 1st Year; Beginner&#x27;s Bash.</dd></div>
+                <div><dt class="font-semibold text-brand"><a href="?tournament-type=first-year#tournament-schedule" data-tournament-link class="inline-flex items-center min-h-6 underline underline-offset-4">1st Year</a></dt><dd>Iron Tiger Rumble; Grizzly Jr. Grappler; Villa Rica 1st Year; John Wayne Memorial 1st Year; Beginner&#x27;s Bash.</dd></div>
                 <div><dt class="font-semibold text-brand"><a href="?tournament-type=protected#tournament-schedule" data-tournament-link class="inline-flex items-center min-h-6 underline underline-offset-4">Protected</a></dt><dd>Preseason Nationals; Kids Folkstyle Nationals; GA State Qualifiers; Kids / Girls State; Palmetto League Championship.</dd></div>
               </dl>
             </div>
@@ -1538,6 +1525,12 @@
           <div class="section-rule mb-5"></div>
           <h2 class="font-display uppercase text-4xl sm:text-5xl mb-4">Weekly Training Schedule</h2>
           <p class="text-slate-300">Train Hard. Wrestle Tough. Get Better Together.</p>
+        </div>
+
+        <div class="mb-6 bg-ink-card border border-brand rounded-xl p-5">
+          <h3 class="font-head font-700 uppercase text-xl text-brand mb-2">Thanksgiving Day — Gym closed</h3>
+          <p class="text-slate-200"><strong class="text-white">Thursday, <time datetime="2026-11-26">November 26, 2026</time>:</strong> No wrestling practice. All classes are canceled for the day, including Intermediate, Girls Program, and Advanced Competition Team.</p>
+          <p class="mt-2 text-sm text-slate-300">Regular weekly class times are listed below; the November 26 closure overrides all Thursday sessions.</p>
         </div>
 
         <div class="grid sm:grid-cols-2 gap-4">
