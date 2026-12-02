@@ -2334,8 +2334,12 @@
         </div>
 
         <div class="mx-auto w-full max-w-3xl rounded-2xl border border-brand/40 bg-ink-card p-2 sm:p-4 shadow-2xl shadow-black/40">
-          <a href="https://www.tiktok.com/@backyardbullieswc" target="_blank" rel="noopener noreferrer" class="mb-2 inline-flex min-h-11 items-center px-2 text-brand underline underline-offset-4 hover:text-white">Watch @backyardbullieswc on TikTok<span class="sr-only"> (opens in new window)</span></a>
+          <div id="tiktok-profile-fallback">
+            <a href="https://www.tiktok.com/@backyardbullieswc" target="_blank" rel="noopener noreferrer" class="mb-2 inline-flex min-h-11 items-center px-2 text-brand underline underline-offset-4 hover:text-white">Watch @backyardbullieswc on TikTok<span class="sr-only"> (opens in new window)</span></a>
+          </div>
           <iframe
+            id="tiktok-profile"
+            name="__tt_embed__backyardbullieswc"
             src="https://www.tiktok.com/embed/@backyardbullieswc"
             title="Recent TikTok videos from Backyard Bullies Wrestling Club"
             height="460"
@@ -2346,6 +2350,48 @@
 
       </div>
     </section>
+
+    <script>
+      (() => {
+        const frame = document.getElementById('tiktok-profile');
+        const fallback = document.getElementById('tiktok-profile-fallback');
+        let fallbackTimer;
+        const observer = new IntersectionObserver(([entry]) => {
+          if (!entry.isIntersecting) return;
+          observer.disconnect();
+          fallbackTimer = window.setTimeout(() => { fallback.hidden = false; }, 6000);
+        });
+
+        function confirmTikTokFeed(event) {
+          if (event.origin !== 'https://www.tiktok.com' || event.source !== frame.contentWindow ||
+              typeof event.data !== 'string' || !event.data.startsWith('{')) return;
+
+          let layout;
+          try {
+            layout = JSON.parse(event.data);
+          } catch {
+            return;
+          }
+          // At supported widths, TikTok's unavailable profile card reports 310px.
+          // Its video list reports at least 350px, including at the narrowest viewport.
+          if (layout?.signalSource !== frame.name || !Number.isFinite(layout.height) || layout.height < 350) return;
+
+          observer.disconnect();
+          window.clearTimeout(fallbackTimer);
+          window.removeEventListener('message', confirmTikTokFeed);
+          const focused = document.activeElement;
+          if (fallback.contains(focused)) {
+            focused.addEventListener('blur', () => { fallback.hidden = true; }, { once: true });
+          } else {
+            fallback.hidden = true;
+          }
+        }
+
+        window.addEventListener('message', confirmTikTokFeed);
+        fallback.hidden = true;
+        observer.observe(frame);
+      })();
+    </script>
 
     <!-- ============ PODCAST ============ -->
     <section id="podcast" class="py-20 sm:py-24 border-b border-ink-line">
