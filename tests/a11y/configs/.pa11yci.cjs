@@ -67,12 +67,10 @@ const config = {
     chromeLaunchConfig: {
       args: ["--no-sandbox", "--disable-setuid-sandbox", "--disable-dev-shm-usage"],
     },
-    // Third-party embeds we don't author / can't remediate (TikTok injects its
-    // own untitled iframe; Maps/Calendar are cross-origin). Hidden before the
-    // scan so the gate measures our own markup only — mirrors the axe excludes
-    // in ../tests/wcag-audit.spec.js.
+    // Hide cross-origin frames to match the Playwright audit in
+    // ../tests/wcag-audit.spec.js. Pa11y still scans the surrounding site markup.
     hideElements:
-      '.tiktok-embed, a[href*="tiktok.com"][href*="refer=creator_embed"], iframe[src*="google.com/maps"], iframe[src*="calendar.google.com"]',
+      'iframe[src^="https://www.tiktok.com/embed/"], iframe[src*="google.com/maps"], iframe[src*="calendar.google.com"]',
     // Playwright + axe-core is the canonical color-contrast gate for this site.
     // Pa11y's axe runner misreports contrast on alpha/gradient/image-backed
     // sections that the canonical rendered axe scan passes, so suppress only
