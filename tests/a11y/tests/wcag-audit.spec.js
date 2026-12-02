@@ -37,11 +37,10 @@ if (!PAGES) {
 
 const WCAG_TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa", "best-practice"];
 
-// Third-party embeds we don't author and can't remediate (TikTok injects its own
-// untitled iframe + controls; Google Maps/Calendar are cross-origin so axe can
-// only flag frame-tested). Excluded from the gate so it measures OUR code only.
+// Cross-origin embeds contain third-party controls. The audit covers the
+// surrounding site markup.
 const THIRD_PARTY_EXCLUDES = [
-  ".tiktok-embed",
+  'iframe[src^="https://www.tiktok.com/embed/"]',
   'iframe[src*="google.com/maps"]',
   'iframe[src*="calendar.google.com"]',
 ];
