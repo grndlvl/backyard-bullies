@@ -58,41 +58,38 @@ test("tournament schedule is grouped under Events, separate from weekly training
 test("multiple types use OR, keep overlap once, and support keyboard and history", async ({
   page,
 }) => {
-  await expect(visibleRows(page)).toHaveCount(17);
+  await expect(visibleRows(page)).toHaveCount(15);
   await checkbox(page, "hammer").focus();
   await page.keyboard.press("Space");
   await expect(visibleRows(page)).toHaveCount(4);
   await checkbox(page, "first-year").focus();
   await page.keyboard.press("Space");
-  await expect(visibleRows(page)).toHaveCount(9);
+  await expect(visibleRows(page)).toHaveCount(8);
   await expect(visibleRows(page).filter({ hasText: "Iron Tiger Rumble" })).toHaveCount(1);
   await expect(page.locator("#tournament-status")).toHaveText(
-    "Showing 9 of 17 schedule entries · 8 tournaments to export · 1 canceled",
+    "Showing 8 of 15 schedule entries · 8 tournaments to export",
   );
   await page.goBack();
   await expect(visibleRows(page)).toHaveCount(4);
   await expect(checkbox(page, "first-year")).not.toBeChecked();
   await page.goForward();
-  await expect(visibleRows(page)).toHaveCount(9);
+  await expect(visibleRows(page)).toHaveCount(8);
   await page.reload();
   await page.locator("#tournament-filter-panel summary").click();
   await expect(checkbox(page, "hammer")).toBeChecked();
   await expect(checkbox(page, "first-year")).toBeChecked();
   await page.getByRole("button", { name: "All types", exact: true }).click();
-  await expect(visibleRows(page)).toHaveCount(17);
+  await expect(visibleRows(page)).toHaveCount(15);
 });
 
-test("canceled tournament stays visible and muted when filtered or sorted", async ({ page }) => {
-  const canceled = visibleRows(page).filter({ hasText: "Life U Kid 1st Year" });
-  await expect(canceled).toHaveCount(1);
-  await expect(canceled).toHaveAttribute("data-tournament-status", "canceled");
-  await expect(canceled).toContainText("❌ Canceled");
-  await expect(canceled.locator("p").first()).toHaveCSS("text-decoration-line", "line-through");
-  await expect(canceled.locator("p").first()).toHaveCSS("color", "rgb(148, 163, 184)");
+test("past tournaments and expired cancellation alerts are absent", async ({ page }) => {
+  await expect(page.locator("#club-alerts")).toHaveCount(0);
+  await expect(page.locator('.tournament-entry time[datetime="2026-12-05"]')).toHaveCount(0);
+  await expect(page.locator('.tournament-entry time[datetime="2026-12-06"]')).toHaveCount(0);
+  await expect(visibleRows(page).first()).toContainText("Iron Tiger Rumble");
   await checkbox(page, "first-year").check();
-  await expect(canceled).toBeVisible();
   await sortSchedule(page, "distance-asc");
-  await expect(canceled).toBeVisible();
+  await expect(visibleRows(page)).toHaveCount(5);
   await expect(page.locator("#tournament-export")).toHaveText("Download selection (5 events, ICS)");
 });
 
@@ -105,21 +102,21 @@ test("existing schedule priority links open a filtered list, move focus, and sur
   await expect(page.locator("footer [data-tournament-link]")).toHaveCount(0);
   const href = await link.getAttribute("href");
   await link.click();
-  await expect(visibleRows(page)).toHaveCount(2);
+  await expect(visibleRows(page)).toHaveCount(1);
   await expect(page.locator("#tournament-heading")).toBeFocused();
   await expect(visibleRows(page).filter({ hasText: "Palmetto League Championship" })).toHaveCount(
     1,
   );
   await page.goto(href);
   await expect(checkbox(page, "palmetto")).toBeChecked();
-  await expect(visibleRows(page)).toHaveCount(2);
+  await expect(visibleRows(page)).toHaveCount(1);
 });
 
 test("distance sorting is global, shows years, and restores month grouping", async ({ page }) => {
   await expect(page.locator(".tournament-year:visible")).toHaveCount(0);
   await sortSchedule(page, "distance-asc");
-  await expect(visibleRows(page).first()).toContainText("Ninety Six Open");
-  await expect(page.locator(".tournament-year:visible")).toHaveCount(17);
+  await expect(visibleRows(page).first()).toContainText("Palmetto League Championship");
+  await expect(page.locator(".tournament-year:visible")).toHaveCount(15);
   await expect(page.locator("[data-tournament-month]:visible")).toHaveCount(0);
   await page.goBack();
   await expect(page.locator("#tournament-date-heading")).toHaveAttribute("aria-sort", "ascending");
@@ -135,11 +132,11 @@ test("distance sorting is global, shows years, and restores month grouping", asy
   );
   expect(tail.every((text) => text === "—" || text === "Varies")).toBe(true);
   await checkbox(page, "first-year").check();
-  await expect(visibleRows(page)).toHaveCount(6);
+  await expect(visibleRows(page)).toHaveCount(5);
   await expect(visibleRows(page).first()).toContainText("Iron Tiger Rumble");
   await sortSchedule(page, "date");
   await expect(page.locator("[data-tournament-month]:visible")).toHaveCount(2);
-  await expect(visibleRows(page).first()).toContainText("Life U Kid 1st Year");
+  await expect(visibleRows(page).first()).toContainText("Iron Tiger Rumble");
   await expect(page.locator(".tournament-year:visible")).toHaveCount(0);
 });
 
@@ -183,9 +180,9 @@ test("full-season and upcoming calendars preserve dates and exclude rest and dup
   await page.locator("#tournament-export").click();
   const current = await downloadText(await currentDownload);
   expect(all).toContain("DTSTART;VALUE=DATE:20261028\r\nDTEND;VALUE=DATE:20261102");
-  expect(current.match(/BEGIN:VEVENT/g)).toHaveLength(13);
+  expect(current.match(/BEGIN:VEVENT/g)).toHaveLength(12);
   expect(current).not.toContain("SUMMARY:Preseason Nationals");
-  expect(current).toContain("DTSTART;VALUE=DATE:20261205\r\nDTEND;VALUE=DATE:20261206");
+  expect(current).toContain("DTSTART;VALUE=DATE:20261212\r\nDTEND;VALUE=DATE:20261213");
   expect(current).toContain("DTSTART;VALUE=DATE:20270227\r\nDTEND;VALUE=DATE:20270301");
   await checkbox(page, "hammer").check();
   await checkbox(page, "first-year").check();
@@ -231,7 +228,7 @@ test("without JavaScript the upcoming schedule and full-season calendar remain a
     await page.goto(`${baseURL}/?tournament-type=hammer#tournament-schedule`, {
       waitUntil: "domcontentloaded",
     });
-    await expect(visibleRows(page)).toHaveCount(17);
+    await expect(visibleRows(page)).toHaveCount(15);
     await expect(page.locator("#tournament-controls")).toBeHidden();
     const response = await page.request.get(`${baseURL}/2026-27-tournament-schedule.ics`);
     expect(response.ok()).toBe(true);
@@ -241,7 +238,9 @@ test("without JavaScript the upcoming schedule and full-season calendar remain a
   }
 });
 
-test("schema matches the upcoming schedule including the canceled tournament", async ({ page }) => {
+test("schema matches the upcoming schedule after past tournaments are removed", async ({
+  page,
+}) => {
   const result = await page.evaluate(() => {
     const schema = JSON.parse(document.getElementById("tournament-schema").textContent);
     const rows = [...document.querySelectorAll(".tournament-entry")].filter(
@@ -259,8 +258,8 @@ test("schema matches the upcoming schedule including the canceled tournament", a
       })),
     };
   });
-  expect(result.schema.numberOfItems).toBe(14);
-  expect(result.schema.itemListElement).toHaveLength(14);
+  expect(result.schema.numberOfItems).toBe(12);
+  expect(result.schema.itemListElement).toHaveLength(12);
   result.schema.itemListElement.forEach(({ item, position }, index) => {
     const entry = result.entries[index];
     expect(position).toBe(index + 1);
