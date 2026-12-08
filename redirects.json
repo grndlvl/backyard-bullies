@@ -36,7 +36,7 @@
     },
     {
       "source": "backyardbullies-wc.com/massage",
-      "target": "https://docs.google.com/forms/d/e/1FAIpQLSfqQz1brHXZdN1iIWRXIhHkAs_2T4ZU8aVni2BQuNoojVtLJQ/viewform?usp=dialog",
+      "target": "https://docs.google.com/forms/d/e/1FAIpQLSc_4Vc1ZhkWWHFb0sjVtxmR74-kPMSLFrvqsE4HjGaJkHEhWw/viewform",
       "statusCode": 302,
       "preserveQueryString": false,
       "includeSubdomains": true,
@@ -44,7 +44,7 @@
     },
     {
       "source": "backyardbullies-wc.com/massage/",
-      "target": "https://docs.google.com/forms/d/e/1FAIpQLSfqQz1brHXZdN1iIWRXIhHkAs_2T4ZU8aVni2BQuNoojVtLJQ/viewform?usp=dialog",
+      "target": "https://docs.google.com/forms/d/e/1FAIpQLSc_4Vc1ZhkWWHFb0sjVtxmR74-kPMSLFrvqsE4HjGaJkHEhWw/viewform",
       "statusCode": 302,
       "preserveQueryString": false,
       "includeSubdomains": true,
