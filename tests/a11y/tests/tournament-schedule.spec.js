@@ -174,13 +174,15 @@ test("full-season and upcoming calendars preserve dates and exclude rest and dup
   const allDownload = page.waitForEvent("download");
   await page.getByRole("link", { name: "Download full season (ICS)" }).click();
   const all = await downloadText(await allDownload);
-  expect(all.match(/BEGIN:VEVENT/g)).toHaveLength(16);
+  expect(all.match(/BEGIN:VEVENT/g)).toHaveLength(15);
   expect(all).not.toContain("SUMMARY:Life U Kid 1st Year");
+  expect(all).not.toContain("SUMMARY:Kids Folkstyle Nationals");
   const currentDownload = page.waitForEvent("download");
   await page.locator("#tournament-export").click();
   const current = await downloadText(await currentDownload);
   expect(all).toContain("DTSTART;VALUE=DATE:20261028\r\nDTEND;VALUE=DATE:20261102");
-  expect(current.match(/BEGIN:VEVENT/g)).toHaveLength(12);
+  expect(current.match(/BEGIN:VEVENT/g)).toHaveLength(11);
+  expect(current).not.toContain("SUMMARY:Kids Folkstyle Nationals");
   expect(current).not.toContain("SUMMARY:Preseason Nationals");
   expect(current).toContain("DTSTART;VALUE=DATE:20261212\r\nDTEND;VALUE=DATE:20261213");
   expect(current).toContain("DTSTART;VALUE=DATE:20270227\r\nDTEND;VALUE=DATE:20270301");
@@ -232,7 +234,7 @@ test("without JavaScript the upcoming schedule and full-season calendar remain a
     await expect(page.locator("#tournament-controls")).toBeHidden();
     const response = await page.request.get(`${baseURL}/2026-27-tournament-schedule.ics`);
     expect(response.ok()).toBe(true);
-    expect((await response.text()).match(/BEGIN:VEVENT/g)).toHaveLength(16);
+    expect((await response.text()).match(/BEGIN:VEVENT/g)).toHaveLength(15);
   } finally {
     await context.close();
   }
@@ -281,6 +283,22 @@ test("schema matches the upcoming schedule after past tournaments are removed", 
     .locator("#tournament-schedule")
     .getByRole("link", { name: "Protected", exact: true })
     .click();
-  await expect(visibleRows(page)).toHaveCount(4);
+  await expect(visibleRows(page)).toHaveCount(3);
   await expect(page.locator("#tournament-filter-summary")).toHaveText("1 type selected");
+});
+
+test("Nationals is still happening but club nonattendance is explicit and disables its export", async ({
+  page,
+}) => {
+  await checkbox(page, "national").check();
+  const row = visibleRows(page);
+  await expect(row).toHaveCount(1);
+  await expect(row.locator("s")).toHaveText("Kids Folkstyle Nationals");
+  await expect(row).toContainText("Club not attending.");
+  await expect(row).toContainText("Event still happening.");
+  await expect(row).not.toContainText("Canceled");
+  await expect(page.locator("#tournament-export")).toBeDisabled();
+  await expect(page.locator("#tournament-status")).toContainText(
+    "0 tournaments to export · 1 club not attending",
+  );
 });

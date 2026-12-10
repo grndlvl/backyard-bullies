@@ -146,20 +146,6 @@ TRANSP:TRANSPARENT
 URL:https://www.backyardbullies-wc.com/#tournament-schedule
 END:VEVENT
 BEGIN:VEVENT
-UID:bybwc-2027-01-22-kids-folkstyle-nationals@backyardbullies-wc.com
-DTSTAMP:20261029T174436Z
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270125
-SUMMARY:Kids Folkstyle Nationals
-LOCATION:Fort Wayne\, IN
-DESCRIPTION:Tentative working schedule. Type: National. Estimated travel: ~
- 9 hr. All-day entry\; confirm event times\, registration\, and club attend
- ance with coaches.
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-URL:https://www.backyardbullies-wc.com/#tournament-schedule
-END:VEVENT
-BEGIN:VEVENT
 UID:bybwc-2027-01-31-north-paulding-hammer@backyardbullies-wc.com
 DTSTAMP:20261029T174436Z
 DTSTART;VALUE=DATE:20270131

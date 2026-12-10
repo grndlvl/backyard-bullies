@@ -647,7 +647,7 @@
           "sport": "Wrestling",
           "startDate": "2027-01-22",
           "endDate": "2027-01-24",
-          "description": "Tentative 2026–27 club tournament schedule. Type: National. Estimated travel: ~9 hr. Confirm dates and club attendance with coaches.",
+          "description": "Tentative 2026–27 tournament listing. Type: National. Estimated travel: ~9 hr. The event is still happening, but Backyard Bullies Wrestling Club will not attend.",
           "url": "https://www.backyardbullies-wc.com/#tournament-schedule",
           "location": {
             "@type": "Place",
@@ -1177,7 +1177,7 @@
               <a href="/2026-27-tournament-schedule.pdf" download class="tournament-action">Download full season <span class="text-xs">(PDF)</span></a>
               <a href="/2026-27-tournament-schedule.ics" download class="tournament-action">Download full season <span class="text-xs">(ICS)</span></a>
             </div>
-            <p class="text-sm text-slate-400">Full-season downloads include past dates. Calendar files use all-day entries and exclude open weekends and canceled tournaments. Downloads are snapshots. Check back for schedule changes.</p>
+            <p class="text-sm text-slate-400">Full-season downloads include past dates. Calendar files use all-day entries and exclude open weekends, canceled tournaments, and events the club will not attend. Downloads are snapshots. Check back for schedule changes.</p>
           </div>
           <div id="tournament-controls" class="mb-5" hidden>
             <details id="tournament-filter-panel" class="rounded-xl border border-ink-line bg-ink-card p-4">
@@ -1205,7 +1205,7 @@
             </details>
             <button type="button" id="tournament-export" class="tournament-action mt-4">Download selection (ICS)</button>
           </div>
-          <p class="text-sm text-slate-300 mb-3" id="tournament-status" role="status" aria-live="polite" aria-atomic="true">21 schedule entries · 16 active tournaments · 1 canceled</p>
+          <p class="text-sm text-slate-300 mb-3" id="tournament-status" role="status" aria-live="polite" aria-atomic="true">15 schedule entries · 11 club tournaments · 1 club not attending</p>
           <p class="text-xs text-slate-400 mb-4">Hover, focus, or tap a type label for details. Press Escape or tap outside to close.</p>
           <div class="overflow-hidden rounded-xl border border-ink-line bg-ink-card">
             <table id="tournament-table" class="w-full text-left text-sm" aria-describedby="tournament-status">
@@ -1348,10 +1348,11 @@
                   <td class="hidden lg:table-cell px-3 py-3 align-top text-slate-300">~2 hr 45 min</td>
                   <td class="hidden lg:table-cell px-3 py-3 align-top text-slate-300"><button type="button" class="tournament-type" aria-label="About 1st Year GAUSA" aria-describedby="tournament-tip-first-year" data-tournament-tooltip="tournament-tip-first-year"><span aria-hidden="true">🥇</span> <span>1st Year GAUSA</span></button></td>
                 </tr>
-                <tr data-tournament-types="national protected" data-tournament-kind="National" class="tournament-entry border-t border-ink-line">
+                <tr data-tournament-types="national" data-tournament-kind="National" data-tournament-status="not-attending" class="tournament-entry border-t border-ink-line">
                   <th scope="row" class="px-3 sm:px-4 py-3 align-top font-head font-normal text-base text-brand"><time datetime="2027-01-22" class="whitespace-nowrap">Jan. 22</time>–<time datetime="2027-01-24" class="whitespace-nowrap">24</time><span class="tournament-year block text-xs text-slate-400" hidden>2027</span></th>
                   <td class="px-3 sm:px-4 py-3 align-top">
-                    <p class="font-semibold text-white">Kids Folkstyle Nationals</p>
+                    <p class="font-semibold text-slate-300"><s>Kids Folkstyle Nationals</s></p>
+                    <p class="text-sm text-slate-200 mt-2"><strong>Club not attending.</strong> Event still happening.</p>
                     <dl class="lg:hidden text-xs text-slate-300 mt-2 space-y-1">
                       <div><dt class="inline text-slate-400">Location: </dt><dd class="inline">Fort Wayne</dd></div>
                       <div><dt class="inline text-slate-400">State: </dt><dd class="inline">IN</dd></div>
@@ -1490,7 +1491,7 @@
               <ul class="list-disc pl-5 space-y-2">
                 <li>Maximum 1 tournament per weekend.</li>
                 <li>At least 1 completely open weekend each month.</li>
-                <li><a href="?tournament-type=national#tournament-schedule" data-tournament-link class="inline-flex items-center min-h-6 text-brand underline underline-offset-4">National</a>, <a href="?tournament-type=qualifier#tournament-schedule" data-tournament-link class="inline-flex items-center min-h-6 text-brand underline underline-offset-4">Qualifier</a>, and <a href="?tournament-type=state#tournament-schedule" data-tournament-link class="inline-flex items-center min-h-6 text-brand underline underline-offset-4">State</a> events are protected.</li>
+                <li><a href="?tournament-type=national#tournament-schedule" data-tournament-link class="inline-flex items-center min-h-6 text-brand underline underline-offset-4">National</a>, <a href="?tournament-type=qualifier#tournament-schedule" data-tournament-link class="inline-flex items-center min-h-6 text-brand underline underline-offset-4">Qualifier</a>, and <a href="?tournament-type=state#tournament-schedule" data-tournament-link class="inline-flex items-center min-h-6 text-brand underline underline-offset-4">State</a> events are protected when the club plans to attend.</li>
               </ul>
               <p class="mt-4 text-slate-400">These are the planning rules for the tentative schedule. The open-weekend conflicts below still need confirmation.</p>
             </div>
@@ -1499,7 +1500,7 @@
               <dl class="space-y-3">
                 <div><dt class="font-semibold text-brand"><a href="?tournament-type=hammer#tournament-schedule" data-tournament-link class="inline-flex items-center min-h-6 underline underline-offset-4">Hammer Series</a></dt><dd>Iron Tiger Rumble; Goldmine Classic; Van Epps Memorial; North Paulding Hammer.</dd></div>
                 <div><dt class="font-semibold text-brand"><a href="?tournament-type=first-year#tournament-schedule" data-tournament-link class="inline-flex items-center min-h-6 underline underline-offset-4">1st Year</a></dt><dd>Iron Tiger Rumble; Grizzly Jr. Grappler; Villa Rica 1st Year; John Wayne Memorial 1st Year; Beginner&#x27;s Bash.</dd></div>
-                <div><dt class="font-semibold text-brand"><a href="?tournament-type=protected#tournament-schedule" data-tournament-link class="inline-flex items-center min-h-6 underline underline-offset-4">Protected</a></dt><dd>Kids Folkstyle Nationals; GA State Qualifiers; Kids / Girls State; Palmetto League Championship.</dd></div>
+                <div><dt class="font-semibold text-brand"><a href="?tournament-type=protected#tournament-schedule" data-tournament-link class="inline-flex items-center min-h-6 underline underline-offset-4">Protected</a></dt><dd>GA State Qualifiers; Kids / Girls State; Palmetto League Championship.</dd></div>
               </dl>
             </div>
           </div>
@@ -1507,7 +1508,7 @@
             <p><strong class="text-white">January 31:</strong> North Paulding Hammer is the primary club selection; Beginner's Bash remains available as the 1st-Year option.</p>
             <p><strong class="text-white"><a href="?tournament-type=rest#tournament-schedule" data-tournament-link class="inline-flex items-center min-h-6 text-brand underline underline-offset-4">Open weekends:</a></strong> December 26 and January 30 are marked open, with events also listed on December 27 and January 31. Confirm these weekends with coaches.</p>
           </div>
-          <div id="tournament-tip-national" class="tournament-tooltip" role="tooltip" hidden>National-level event. Kids Folkstyle Nationals is protected on the club schedule.</div>
+          <div id="tournament-tip-national" class="tournament-tooltip" role="tooltip" hidden>National-level event. Kids Folkstyle Nationals is still happening, but the club will not attend.</div>
           <div id="tournament-tip-palmetto" class="tournament-tooltip" role="tooltip" hidden>Palmetto-series event on the South Carolina schedule.</div>
           <div id="tournament-tip-hammer" class="tournament-tooltip" role="tooltip" hidden>Georgia Hammer Series event. Hammer Series is a club scheduling priority.</div>
           <div id="tournament-tip-first-year" class="tournament-tooltip" role="tooltip" hidden>Georgia first-year category. Confirm first-year eligibility with coaches before registering.</div>

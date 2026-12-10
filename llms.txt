@@ -40,7 +40,7 @@ Upcoming dates from the tentative 2026–27 schedule. Dates and club attendance 
 | Jan. 2, 2027 | Goldmine Classic | Lumpkin HS | GA | ~2 hr 45 min | Hammer GAUSA |
 | Jan. 9, 2027 | Van Epps Memorial | Cambridge HS | GA | ~2 hr 25 min | Hammer GAUSA |
 | Jan. 16, 2027 | John Wayne Memorial 1st Year | Dawsonville | GA | ~2 hr 45 min | 1st Year GAUSA |
-| Jan. 22–24, 2027 | Kids Folkstyle Nationals | Fort Wayne | IN | ~9 hr | National |
+| Jan. 22–24, 2027 | ~~Kids Folkstyle Nationals~~ — Club not attending; event still happening | Fort Wayne | IN | ~9 hr | National |
 | Jan. 30, 2027 | Open weekend | — | — | — | Rest |
 | Jan. 31, 2027 | North Paulding Hammer | North Paulding HS | GA | ~2 hr 15 min | Hammer GAUSA |
 | Jan. 31, 2027 | Beginner's Bash | Woodstock HS | GA | ~2 hr 20 min | 1st Year GAUSA |
@@ -51,19 +51,19 @@ Upcoming dates from the tentative 2026–27 schedule. Dates and club attendance 
 
 Scheduling priorities: GA USAW → Hammer Series → 1st Year → SC USAW/Palmetto → Distance.
 
-Scheduling rules: Maximum 1 tournament per weekend. At least 1 completely open weekend each month. National, Qualifier, and State events are protected.
+Scheduling rules: Maximum 1 tournament per weekend. At least 1 completely open weekend each month. National, Qualifier, and State events are protected when the club plans to attend.
 
 Priority events:
 
 - Hammer Series: Iron Tiger Rumble; Goldmine Classic; Van Epps Memorial; North Paulding Hammer.
 - 1st Year: Iron Tiger Rumble; Grizzly Jr. Grappler; Villa Rica 1st Year; John Wayne Memorial 1st Year; Beginner's Bash.
-- Protected: Kids Folkstyle Nationals; GA State Qualifiers; Kids / Girls State; Palmetto League Championship.
+- Protected: GA State Qualifiers; Kids / Girls State; Palmetto League Championship.
 
-The upcoming schedule starts December 12, 2026, with Iron Tiger Rumble and contains 15 entries: 12 tournaments and 3 rest entries. Past tournaments and expired cancellation notices have been removed from the website and TV schedule. Full-season downloads retain past dates for reference.
+The upcoming schedule starts December 12, 2026, with Iron Tiger Rumble and contains 15 entries: 11 club tournaments, 1 event the club will not attend (Kids Folkstyle Nationals), and 3 rest entries. Past tournaments and expired cancellation notices have been removed from the website and TV schedule. Full-season downloads retain past dates for reference.
 
 [Download the full 2026–27 tournament season (PDF)](https://www.backyardbullies-wc.com/2026-27-tournament-schedule.pdf).
 
-[Download the full 2026–27 tournament season as an ICS calendar](https://www.backyardbullies-wc.com/2026-27-tournament-schedule.ics). The full-season downloads include past dates. Calendar entries are all-day and tentative; open weekends and canceled tournaments are excluded. Calendar downloads are snapshots, not live subscriptions. On the website, expand the collapsed type fieldset to select multiple types; events matching any selected type are shown. Sort using the Date and Distance table headers (or the sort selector inside the table on phones), then download the matching tournaments as an ICS file. Filters include GA USAW and Protected events as well as the listed event types. Travel-time ranges sort by their midpoint; unknown times and rest entries appear last. Existing text under Scheduling Priorities & Rules and Priority Events, at the bottom of the tournament block, links directly to filtered lists. Filter and sort selections are preserved in shareable URLs and browser history.
+[Download the full 2026–27 tournament season as an ICS calendar](https://www.backyardbullies-wc.com/2026-27-tournament-schedule.ics). The full-season downloads include past dates. Calendar entries are all-day and tentative; open weekends, canceled tournaments, and events the club will not attend are excluded. Calendar downloads are snapshots, not live subscriptions. On the website, expand the collapsed type fieldset to select multiple types; events matching any selected type are shown. Sort using the Date and Distance table headers (or the sort selector inside the table on phones), then download the matching tournaments as an ICS file. Filters include GA USAW and Protected events as well as the listed event types. Travel-time ranges sort by their midpoint; unknown times and rest entries appear last. Existing text under Scheduling Priorities & Rules and Priority Events, at the bottom of the tournament block, links directly to filtered lists. Filter and sort selections are preserved in shareable URLs and browser history.
 
 January 31: North Paulding Hammer is the primary club selection; Beginner's Bash remains available as the 1st-Year option.
 

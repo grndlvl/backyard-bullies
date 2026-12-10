@@ -89,6 +89,20 @@ test("canceled tournaments remain filterable but never become calendar events", 
   assert.equal((buildCalendar([canceled]).match(/BEGIN:VEVENT/g) || []).length, 0);
 });
 
+test("events the club will not attend remain listed but are excluded from club calendars", () => {
+  const notAttending = {
+    ...event,
+    name: "Kids Folkstyle Nationals",
+    types: ["national"],
+    notAttending: true,
+  };
+  assert.deepEqual(selectEvents([event, notAttending], ["national"]), [notAttending]);
+  const calendar = buildCalendar([event, notAttending]);
+  assert.equal((calendar.match(/BEGIN:VEVENT/g) || []).length, 1);
+  assert.doesNotMatch(calendar, /Kids Folkstyle Nationals|STATUS:CANCELLED/);
+  assert.equal((buildCalendar([notAttending]).match(/BEGIN:VEVENT/g) || []).length, 0);
+});
+
 test("ICS escapes text, uses CRLF, and folds UTF-8 without breaking characters", () => {
   const name = "Équipe 🏆 ".repeat(15) + ", A; B\\C\nNew line";
   const calendar = buildCalendar([{ ...event, name }]);

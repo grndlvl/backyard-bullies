@@ -86,7 +86,9 @@ export function buildCalendar(events, generatedAt = new Date()) {
     "METHOD:PUBLISH",
     "X-WR-CALNAME:Backyard Bullies 2026-27 Tournaments",
   ];
-  for (const event of events.filter((event) => !event.canceled && !event.types.includes("rest"))) {
+  for (const event of events.filter(
+    (event) => !event.canceled && !event.notAttending && !event.types.includes("rest"),
+  )) {
     const end = new Date(`${event.end}T00:00:00Z`);
     end.setUTCDate(end.getUTCDate() + 1);
     const slug = event.name
@@ -138,6 +140,7 @@ export function readSchedule(table) {
       minutes: travelMinutes(travel),
       kind: row.dataset.tournamentKind,
       canceled: row.dataset.tournamentStatus === "canceled",
+      notAttending: row.dataset.tournamentStatus === "not-attending",
       types: row.dataset.tournamentTypes.split(" "),
     };
   });
@@ -275,11 +278,13 @@ function initializeSchedule() {
       });
     }
     const count = selection.filter(
-      (event) => !event.canceled && !event.types.includes("rest"),
+      (event) => !event.canceled && !event.notAttending && !event.types.includes("rest"),
     ).length;
     status.textContent = `Showing ${selection.length} of ${events.length} schedule entries · ${count} tournament${count === 1 ? "" : "s"} to export`;
     const canceledCount = selection.filter((event) => event.canceled).length;
     if (canceledCount) status.textContent += ` · ${canceledCount} canceled`;
+    const notAttendingCount = selection.filter((event) => event.notAttending).length;
+    if (notAttendingCount) status.textContent += ` · ${notAttendingCount} club not attending`;
     if (sort !== "date")
       status.textContent +=
         sort === "distance-asc" ? " · Shortest travel first" : " · Longest travel first";
