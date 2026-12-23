@@ -3,6 +3,7 @@ export const typeKeys = [
   "first-year",
   "palmetto",
   "national",
+  "raf",
   "open",
   "championship",
   "qualifier",

@@ -146,6 +146,20 @@ TRANSP:TRANSPARENT
 URL:https://www.backyardbullies-wc.com/#tournament-schedule
 END:VEVENT
 BEGIN:VEVENT
+UID:bybwc-2027-01-23-raf-next-gen-charlotte@backyardbullies-wc.com
+DTSTAMP:20261223T170000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:RAF Next Gen Charlotte
+LOCATION:Charlotte Convention Center\, Charlotte\, NC
+DESCRIPTION:Tentative working schedule. Type: RAF Next Gen. Estimated trave
+ l: ~3 hr. All-day entry\; confirm event times\, registration\, and club at
+ tendance with coaches.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://www.backyardbullies-wc.com/#tournament-schedule
+END:VEVENT
+BEGIN:VEVENT
 UID:bybwc-2027-01-31-north-paulding-hammer@backyardbullies-wc.com
 DTSTAMP:20261029T174436Z
 DTSTART;VALUE=DATE:20270131

@@ -497,7 +497,7 @@
     "description": "Upcoming events on the tentative season schedule. Event dates and club attendance require confirmation. Open weekends are not tournament events.",
     "url": "https://www.backyardbullies-wc.com/#tournament-schedule",
     "itemListOrder": "https://schema.org/ItemListOrderAscending",
-    "numberOfItems": 12,
+    "numberOfItems": 13,
     "itemListElement": [
       {
         "@type": "ListItem",
@@ -665,6 +665,32 @@
         "position": 8,
         "item": {
           "@type": "SportsEvent",
+          "@id": "https://www.backyardbullies-wc.com/#tournament-2027-01-23-raf-next-gen-charlotte",
+          "name": "RAF Next Gen Charlotte",
+          "sport": "Wrestling",
+          "startDate": "2027-01-23",
+          "endDate": "2027-01-23",
+          "description": "Tentative 2026–27 club tournament schedule. Type: RAF Next Gen. Estimated travel: ~3 hr. Confirm dates and club attendance with coaches.",
+          "url": "https://www.realamericanfreestyle.com/next-gen/raf-next-gen-charlotte",
+          "location": {
+            "@type": "Place",
+            "name": "Charlotte Convention Center",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "501 S. College St.",
+              "addressLocality": "Charlotte",
+              "addressRegion": "NC",
+              "postalCode": "28202",
+              "addressCountry": "US"
+            }
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "item": {
+          "@type": "SportsEvent",
           "@id": "https://www.backyardbullies-wc.com/#tournament-2027-01-31-north-paulding-hammer",
           "name": "North Paulding Hammer",
           "sport": "Wrestling",
@@ -685,7 +711,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 9,
+        "position": 10,
         "item": {
           "@type": "SportsEvent",
           "@id": "https://www.backyardbullies-wc.com/#tournament-2027-01-31-beginner-s-bash",
@@ -708,7 +734,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 10,
+        "position": 11,
         "item": {
           "@type": "SportsEvent",
           "@id": "https://www.backyardbullies-wc.com/#tournament-2027-02-06-palmetto-league-championship",
@@ -731,7 +757,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 11,
+        "position": 12,
         "item": {
           "@type": "SportsEvent",
           "@id": "https://www.backyardbullies-wc.com/#tournament-2027-02-20-ga-state-qualifiers",
@@ -754,7 +780,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 12,
+        "position": 13,
         "item": {
           "@type": "SportsEvent",
           "@id": "https://www.backyardbullies-wc.com/#tournament-2027-02-27-kids-girls-state",
@@ -878,6 +904,21 @@
 
   <main id="main" tabindex="-1" class="pt-16 focus:outline-none">
 
+    <!-- ============ CHRISTMAS PRACTICE NOTICE ============ -->
+    <section id="christmas-practice-notice" aria-labelledby="christmas-notice-title" class="holiday-announcement bg-ink-soft border-b border-brand/40">
+      <span class="holiday-snow" aria-hidden="true"></span>
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8 grid grid-cols-2 sm:grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-5 sm:gap-8 text-center">
+        <img src="images/bulldog-santa.webp" alt="Backyard Bullies bulldog wearing a Santa hat" width="1254" height="1254" class="w-28 sm:w-32 lg:w-40 h-auto justify-self-end sm:justify-self-start" />
+        <div class="col-span-2 sm:col-span-1 order-last sm:order-none min-w-0">
+          <p class="font-head uppercase tracking-widest text-brand text-sm mb-2">Christmas practice notice</p>
+          <h2 id="christmas-notice-title" class="font-display uppercase text-3xl sm:text-4xl mb-3">No practices Thursday or Friday</h2>
+          <p class="text-lg text-white font-semibold"><time datetime="2026-12-24">Thursday, December 24</time> &amp; <time datetime="2026-12-25">Friday, December 25, 2026</time></p>
+          <p class="text-slate-200 mt-3">Merry Christmas, Bullies family! Enjoy the holiday.</p>
+        </div>
+        <img src="images/christmas-presents.webp" alt="" width="1312" height="1199" class="w-28 sm:w-32 lg:w-40 h-auto" />
+      </div>
+    </section>
+
     <!-- ============ HERO ============ -->
     <section id="home" class="relative">
       <img src="images/optimized/cover.webp" alt="Backyard Bullies wrestlers training on the mat" width="960" height="640" fetchpriority="high" class="absolute inset-0 w-full h-full object-cover" />
@@ -923,7 +964,7 @@
           <h2 id="friday-announcement-title" class="font-display uppercase text-4xl sm:text-5xl mb-5">Fridays: One<br />Combined Class</h2>
           <p class="font-display text-4xl sm:text-5xl text-brand mb-5">5:00–7:00 PM</p>
           <p class="text-slate-200 text-lg mb-4"><strong class="text-white">All programs welcome:</strong> beginners, intermediate, advanced, and girls wrestling.</p>
-          <p class="text-slate-300 mb-4">Friday practices are combined throughout the high school season, through the end of February 2027.</p>
+          <p class="text-slate-300 mb-4">Friday practices are combined throughout the high school season, through the end of February 2027. <strong class="text-white">No practice on Christmas Day, Friday, December 25.</strong></p>
           <p class="text-slate-300 mb-6">Thank you for your flexibility and continued support!</p>
           <a href="#schedule" class="inline-flex items-center min-h-11 text-brand underline underline-offset-4 hover:text-white">View the updated weekly schedule</a>
         </div>
@@ -1104,6 +1145,20 @@
 
         <div id="special-events" class="grid grid-cols-1 lg:grid-cols-3 gap-6 scroll-mt-24">
 
+          <!-- RAF Next Gen Charlotte -->
+          <article id="raf-next-gen-charlotte" class="lg:col-span-3 bg-ink-card border-2 border-brand rounded-xl p-6 sm:p-8 grid sm:grid-cols-[auto_minmax(0,1fr)] items-center gap-6 sm:gap-8 scroll-mt-24">
+            <img src="images/camps/raf-next-gen-charlotte-2027.webp" alt="RAF Next Gen Charlotte event artwork" width="1600" height="2000" loading="lazy" class="w-48 h-auto rounded-lg mx-auto" />
+            <div>
+              <p class="font-head uppercase tracking-widest text-brand text-sm mb-3">Youth wrestling · Season 2</p>
+              <h3 class="font-display uppercase text-3xl sm:text-4xl text-white mb-4">RAF Next Gen Charlotte</h3>
+              <p class="font-head text-2xl text-brand mb-4"><time datetime="2027-01-23">Saturday, January 23, 2027</time></p>
+              <p class="text-white font-semibold">Charlotte Convention Center</p>
+              <p class="text-slate-200 mb-4">501 S. College St., Charlotte, NC 28202</p>
+              <p class="text-slate-300 mb-6">RAF's youth wrestling tournament series returns to Charlotte. About 3 hours from Augusta. Confirm registration and club attendance with coaches.</p>
+              <a href="https://www.realamericanfreestyle.com/next-gen/raf-next-gen-charlotte" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-brand text-ink font-head font-700 uppercase text-sm px-5 py-3 rounded-md hover:bg-brand-dark transition-colors">Event details &amp; registration<span class="sr-only"> (opens in new window)</span></a>
+            </div>
+          </article>
+
           <!-- Christmas Break Day Camp -->
           <article id="christmas-break-day-camp" class="bg-ink-card border border-ink-line rounded-xl p-6 flex flex-col scroll-mt-24">
             <div class="min-h-20 mb-3">
@@ -1192,6 +1247,7 @@
                 <label class="tournament-filter"><input type="checkbox" name="tournament-type" value="first-year" aria-describedby="tournament-filter-help" /><span aria-hidden="true">🥇</span> 1st Year</label>
                 <label class="tournament-filter"><input type="checkbox" name="tournament-type" value="palmetto" aria-describedby="tournament-filter-help" /><span aria-hidden="true">🌴</span> Palmetto / SCUSA</label>
                 <label class="tournament-filter"><input type="checkbox" name="tournament-type" value="national" aria-describedby="tournament-filter-help" /><span aria-hidden="true">🇺🇸</span> National</label>
+                <label class="tournament-filter"><input type="checkbox" name="tournament-type" value="raf" aria-describedby="tournament-filter-help" />RAF Next Gen</label>
                 <label class="tournament-filter"><input type="checkbox" name="tournament-type" value="open" aria-describedby="tournament-filter-help" /><span aria-hidden="true">🤼</span> Open</label>
                 <label class="tournament-filter"><input type="checkbox" name="tournament-type" value="championship" aria-describedby="tournament-filter-help" /><span aria-hidden="true">🏅</span> Championship</label>
                 <label class="tournament-filter"><input type="checkbox" name="tournament-type" value="qualifier" aria-describedby="tournament-filter-help" /><span aria-hidden="true">🎟️</span> Qualifier</label>
@@ -1205,7 +1261,7 @@
             </details>
             <button type="button" id="tournament-export" class="tournament-action mt-4">Download selection (ICS)</button>
           </div>
-          <p class="text-sm text-slate-300 mb-3" id="tournament-status" role="status" aria-live="polite" aria-atomic="true">15 schedule entries · 11 club tournaments · 1 club not attending</p>
+          <p class="text-sm text-slate-300 mb-3" id="tournament-status" role="status" aria-live="polite" aria-atomic="true">16 schedule entries · 12 club tournaments · 1 club not attending</p>
           <p class="text-xs text-slate-400 mb-4">Hover, focus, or tap a type label for details. Press Escape or tap outside to close.</p>
           <div class="overflow-hidden rounded-xl border border-ink-line bg-ink-card">
             <table id="tournament-table" class="w-full text-left text-sm" aria-describedby="tournament-status">
@@ -1365,6 +1421,23 @@
                   <td class="hidden lg:table-cell px-3 py-3 align-top text-slate-300">~9 hr</td>
                   <td class="hidden lg:table-cell px-3 py-3 align-top text-slate-300"><button type="button" class="tournament-type" aria-label="About National" aria-describedby="tournament-tip-national" data-tournament-tooltip="tournament-tip-national"><span aria-hidden="true">🇺🇸</span> <span>National</span></button></td>
                 </tr>
+                <tr data-tournament-types="raf" data-tournament-kind="RAF Next Gen" class="tournament-entry border-t border-ink-line">
+                  <th scope="row" class="px-3 sm:px-4 py-3 align-top font-head font-normal text-base text-brand"><time datetime="2027-01-23" class="whitespace-nowrap">Jan. 23</time><span class="tournament-year block text-xs text-slate-400" hidden>2027</span></th>
+                  <td class="px-3 sm:px-4 py-3 align-top">
+                    <p class="font-semibold text-white">RAF Next Gen Charlotte</p>
+                    <p class="text-xs mt-1"><a href="https://www.realamericanfreestyle.com/next-gen/raf-next-gen-charlotte" target="_blank" rel="noopener noreferrer" class="text-brand underline underline-offset-2">Event details &amp; registration<span class="sr-only"> (opens in new window)</span></a></p>
+                    <dl class="lg:hidden text-xs text-slate-300 mt-2 space-y-1">
+                      <div><dt class="inline text-slate-400">Location: </dt><dd class="inline">Charlotte Convention Center, Charlotte</dd></div>
+                      <div><dt class="inline text-slate-400">State: </dt><dd class="inline">NC</dd></div>
+                      <div><dt class="inline text-slate-400">Distance: </dt><dd class="inline">~3 hr (est. travel)</dd></div>
+                      <div><dt class="inline text-slate-400">Type: </dt><dd class="inline"><button type="button" class="tournament-type" aria-label="About RAF Next Gen" aria-describedby="tournament-tip-raf" data-tournament-tooltip="tournament-tip-raf">RAF Next Gen</button></dd></div>
+                    </dl>
+                  </td>
+                  <td class="hidden lg:table-cell px-3 py-3 align-top text-slate-300">Charlotte Convention Center</td>
+                  <td class="hidden lg:table-cell px-3 py-3 align-top text-slate-300">NC</td>
+                  <td class="hidden lg:table-cell px-3 py-3 align-top text-slate-300">~3 hr</td>
+                  <td class="hidden lg:table-cell px-3 py-3 align-top text-slate-300"><button type="button" class="tournament-type" aria-label="About RAF Next Gen" aria-describedby="tournament-tip-raf" data-tournament-tooltip="tournament-tip-raf">RAF Next Gen</button></td>
+                </tr>
                 <tr data-tournament-types="rest" data-tournament-kind="Rest" class="tournament-entry border-t border-ink-line bg-ink/30">
                   <th scope="row" class="px-3 sm:px-4 py-3 align-top font-head font-normal text-base text-slate-300"><time datetime="2027-01-30" class="whitespace-nowrap">Jan. 30</time><span class="tournament-year block text-xs text-slate-400" hidden>2027</span></th>
                   <td class="px-3 sm:px-4 py-3 align-top">
@@ -1518,6 +1591,7 @@
           <div id="tournament-tip-qualifier" class="tournament-tooltip" role="tooltip" hidden>Georgia state qualifier. A protected club event; location varies.</div>
           <div id="tournament-tip-state" class="tournament-tooltip" role="tooltip" hidden>Georgia Kids / Girls State event. Protected on the club schedule.</div>
           <div id="tournament-tip-rest" class="tournament-tooltip" role="tooltip" hidden>Open weekend listed for rest. See the notes about December 26 and January 30. Rest entries are excluded from calendar downloads.</div>
+          <div id="tournament-tip-raf" class="tournament-tooltip" role="tooltip" hidden>RAF Next Gen youth wrestling series. Confirm divisions, registration, and club attendance with coaches.</div>
         </section>
 
       </div>
@@ -1531,6 +1605,16 @@
           <h2 class="font-display uppercase text-4xl sm:text-5xl mb-4">Weekly Training Schedule</h2>
           <p class="text-slate-300">Train Hard. Wrestle Tough. Get Better Together.</p>
         </div>
+
+        <aside aria-labelledby="schedule-christmas-title" class="mb-8 rounded-xl border-2 border-brand bg-brand/10 p-5 sm:p-6 flex flex-col sm:flex-row items-center gap-5 text-center sm:text-left">
+          <img src="images/bulldog-santa.webp" alt="" width="1254" height="1254" loading="lazy" class="w-20 h-auto shrink-0" />
+          <div>
+            <p class="font-head uppercase tracking-widest text-brand text-sm mb-2">Christmas practice break</p>
+            <h3 id="schedule-christmas-title" class="font-display uppercase text-2xl sm:text-3xl text-white mb-2">No practices Thursday or Friday</h3>
+            <p class="text-lg text-white font-semibold"><time datetime="2026-12-24">December 24</time> &amp; <time datetime="2026-12-25">December 25, 2026</time></p>
+            <p class="text-slate-200 mt-2">Merry Christmas, Bullies family!</p>
+          </div>
+        </aside>
 
         <div class="grid sm:grid-cols-2 gap-4">
           <!-- Beginners -->

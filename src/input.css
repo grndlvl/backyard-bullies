@@ -2,6 +2,53 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Decorative snowfall stays behind the Christmas announcement content. */
+.holiday-announcement {
+  position: relative;
+  overflow: hidden;
+}
+
+.holiday-snow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle, rgb(255 255 255 / 70%) 1px, transparent 2px),
+    radial-gradient(circle, rgb(255 255 255 / 50%) 1.5px, transparent 2.5px),
+    radial-gradient(circle, rgb(255 255 255 / 35%) 2px, transparent 3px),
+    radial-gradient(circle, rgb(255 255 255 / 60%) 1px, transparent 2px);
+  background-size:
+    149px 160px,
+    223px 210px,
+    311px 260px,
+    419px 310px;
+  animation: holiday-snowfall 14s linear infinite;
+}
+
+@keyframes holiday-snowfall {
+  from {
+    background-position:
+      0 -160px,
+      30px -210px,
+      60px -260px,
+      90px -310px;
+  }
+
+  to {
+    background-position:
+      0 0,
+      30px 0,
+      60px 0,
+      90px 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .holiday-snow {
+    animation: none;
+  }
+}
+
 /* ---- Custom site styles (moved out of the inline \3c style> in index.html) ---- */
 html {
   scroll-behavior: smooth;
