@@ -75,7 +75,7 @@ Club facts (address, phone, email, schedule times, prices, coach credentials, ag
 
 ## Calendar links (easy to confuse)
 
-- **Book a private lesson** → appointment page `https://calendar.app.google/YWEA7KkwjzbzRbXF7`
+- **Purchase private lessons** → Square checkout `https://square.link/u/POL3LM8m`
 - **View Live Calendar** → public calendar embed `https://calendar.google.com/calendar/embed?src=backyardbullieswc%40gmail.com&ctz=America/New_York` (collapsible iframe in the Schedule section + an open-in-new-tab link).
 
 These are **different URLs** — don't merge them.
