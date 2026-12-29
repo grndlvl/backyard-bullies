@@ -2,50 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Cyan and gold confetti settles behind the New Year announcement. */
-.holiday-announcement {
-  position: relative;
-  overflow: hidden;
-  background-image:
-    radial-gradient(ellipse at top left, rgb(63 200 244 / 12%), transparent 50%),
-    radial-gradient(ellipse at bottom right, rgb(255 209 102 / 12%), transparent 50%);
-}
-
-.holiday-confetti {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background-image:
-    radial-gradient(ellipse 2px 5px at 20% 25%, rgb(255 209 102 / 60%) 90%, transparent),
-    radial-gradient(ellipse 5px 2px at 70% 65%, rgb(63 200 244 / 60%) 90%, transparent),
-    radial-gradient(circle, rgb(255 209 102 / 55%) 1.5px, transparent 2.5px);
-  background-size:
-    97px 113px,
-    151px 167px,
-    211px 193px;
-  background-repeat: repeat;
-  opacity: 0.5;
-  animation: holiday-confetti-settle 4s ease-out both;
-}
-
-@keyframes holiday-confetti-settle {
-  from {
-    transform: translateY(-60px);
-    opacity: 0;
-  }
-
-  to {
-    transform: translateY(0);
-    opacity: 0.5;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .holiday-confetti {
-    animation: none;
-  }
-}
-
 /* ---- Custom site styles (moved out of the inline \3c style> in index.html) ---- */
 html {
   scroll-behavior: smooth;
