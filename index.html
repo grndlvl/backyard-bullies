@@ -146,7 +146,7 @@
         { "@type": "Offer", "name": "Beginners Wrestling Program" },
         { "@type": "Offer", "name": "Intermediate Wrestling Program" },
         { "@type": "Offer", "name": "Advanced Competition Team" },
-        { "@type": "Offer", "name": "Private Wrestling Lessons", "description": "Single 60-minute one-on-one wrestling lesson with Coach Sean or Coach Justin; contact the club for packages", "price": "60", "priceCurrency": "USD", "url": "https://square.link/u/POL3LM8m" },
+        { "@type": "Offer", "name": "Private Wrestling Lessons", "description": "Single 60-minute one-on-one wrestling lesson with Coach Sean or Coach Justin; contact the club for packages", "price": "60", "priceCurrency": "USD", "url": "https://calendar.app.google/B3FFmMw5n69Lsn5f6" },
         { "@type": "Offer", "name": "Free Sunday CSRA Practice" }
       ]
     },
@@ -1049,7 +1049,7 @@
             <h3 class="font-head font-700 uppercase text-xl text-white mb-1">Private Wrestling Lessons</h3>
             <p class="text-xs uppercase tracking-wide text-slate-400 mb-4">One-on-one coaching · $60 for 60 minutes</p>
             <p class="text-slate-200 text-sm mb-4">Train one-on-one with Coach Sean or Coach Justin to address specific skills, prepare for competition, or accelerate progress. <a href="#private-lesson-pricing" class="text-brand underline underline-offset-2">View private lesson packages.</a></p>
-            <a href="https://square.link/u/POL3LM8m" target="_blank" rel="noopener noreferrer" class="text-brand font-semibold text-sm underline underline-offset-2">Buy a single lesson · $60 <span class="sr-only">(opens in new window)</span> →</a>
+            <a href="https://calendar.app.google/B3FFmMw5n69Lsn5f6" target="_blank" rel="noopener noreferrer" class="text-brand font-semibold text-sm underline underline-offset-2">Book a private lesson <span class="sr-only">(opens in new window)</span> →</a>
           </article>
           <article id="free-sunday-practice" class="bg-ink-card border border-ink-line rounded-xl p-6 hover:border-brand/60 transition-colors scroll-mt-24">
             <h3 class="font-head font-700 uppercase text-xl text-white mb-1">Free Sunday CSRA Practice</h3>
@@ -1566,9 +1566,9 @@
           <p class="text-slate-300">First 3 classes free, year-round training, and simple billing — we send an invoice by email, or you can pay in person. Call or text us to get started.</p>
         </div>
 
-        <div class="grid lg:grid-cols-3 gap-5 mb-8">
+        <div class="grid lg:grid-cols-3 gap-5 mb-5">
           <!-- Monthly membership rates -->
-          <article class="lg:col-span-2 bg-ink-card border border-ink-line rounded-xl p-6 flex flex-col">
+          <article id="membership-rates" class="lg:col-span-2 bg-ink-card border border-ink-line rounded-xl p-6 flex flex-col">
             <h3 class="font-head font-700 uppercase text-xl mb-1">Monthly Membership Rates</h3>
             <p class="text-slate-400 text-sm mb-5">Pick the number of practices that fits your week — every program included.</p>
             <ul class="divide-y divide-ink-line">
@@ -1595,47 +1595,56 @@
             </a>
           </article>
 
-          <div class="flex flex-col gap-5">
-            <!-- Open mat / drop-in -->
-            <article class="bg-ink-card border border-ink-line rounded-xl p-6 flex flex-col flex-1">
-              <h3 class="font-head font-700 uppercase text-xl mb-1">Open Mat / Drop-In</h3>
-              <p class="text-slate-400 text-sm mb-4">Single session, any program.</p>
-              <p class="font-display text-4xl text-brand mb-1">$15</p>
-              <p class="text-xs uppercase tracking-wide text-slate-400 mb-6">per session</p>
-              <a href="https://checkout.square.site/merchant/MLTT3JBJQKJJ0/checkout/WXO7K52ZS4BHQTZK4USTYYZW" target="_blank" rel="noopener noreferrer"
-                 class="mt-auto inline-flex items-center justify-center gap-2 bg-brand text-ink font-head font-700 uppercase text-sm px-5 py-3 rounded-md hover:bg-brand-dark transition-colors">
-                Pay Drop-In Online<span class="sr-only"> (opens in new window)</span>
-              </a>
-              <p class="text-slate-400 text-xs mt-3">Or pay in person at the door.</p>
-            </article>
+          <!-- Open mat / drop-in -->
+          <article id="drop-in-pricing" class="bg-ink-card border border-ink-line rounded-xl p-6 flex flex-col">
+            <h3 class="font-head font-700 uppercase text-xl mb-1">Open Mat / Drop-In</h3>
+            <p class="text-slate-400 text-sm mb-4">Single session, any program.</p>
+            <p class="font-display text-4xl text-brand mb-1">$15</p>
+            <p class="text-xs uppercase tracking-wide text-slate-400 mb-6">per session</p>
+            <a href="https://checkout.square.site/merchant/MLTT3JBJQKJJ0/checkout/WXO7K52ZS4BHQTZK4USTYYZW" target="_blank" rel="noopener noreferrer"
+               class="mt-auto inline-flex items-center justify-center gap-2 bg-brand text-ink font-head font-700 uppercase text-sm px-5 py-3 rounded-md hover:bg-brand-dark transition-colors">
+              Pay Drop-In Online<span class="sr-only"> (opens in new window)</span>
+            </a>
+            <p class="text-slate-400 text-xs mt-3">Or pay in person at the door.</p>
+          </article>
+        </div>
 
-            <!-- Private lessons -->
-            <article id="private-lesson-pricing" class="bg-ink-card border border-ink-line rounded-xl p-6 flex flex-col flex-1">
-              <h3 class="font-head font-700 uppercase text-xl mb-1">Private Lessons</h3>
-              <p class="text-slate-400 text-sm mb-4">One-on-one coaching with Coach Sean or Coach Justin.</p>
-              <p class="font-display text-4xl text-brand mb-1">$60</p>
-              <p class="text-xs uppercase tracking-wide text-slate-400 mb-6">60-minute session</p>
-              <table class="w-full text-left text-sm text-slate-200 mb-6">
+        <!-- Private coaching: booking and packages -->
+        <article id="private-lesson-pricing" class="bg-ink-card border border-brand/40 rounded-xl overflow-hidden mb-8 scroll-mt-24">
+          <div class="grid lg:grid-cols-2">
+            <div class="p-6 sm:p-8 border-b lg:border-b-0 lg:border-r border-ink-line">
+              <p class="font-head uppercase tracking-widest text-brand text-sm mb-2">One-on-one training</p>
+              <h3 class="font-display uppercase text-3xl sm:text-4xl mb-3">Private Coaching</h3>
+              <p class="text-white font-semibold mb-4">With Coach Sean or Coach Justin</p>
+              <p class="text-slate-300 text-sm mb-6">Focused coaching to sharpen technique, prepare for competition, and build confidence.</p>
+              <p class="font-display text-5xl text-brand mb-1">$60</p>
+              <p class="text-xs uppercase tracking-wide text-slate-400 mb-6">Per 60-minute lesson</p>
+              <a href="https://calendar.app.google/B3FFmMw5n69Lsn5f6" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex min-h-11 w-full sm:w-auto items-center justify-center gap-2 bg-brand text-ink font-head font-700 uppercase text-sm px-6 py-3 rounded-md hover:bg-brand-dark transition-colors">
+                Book a Private Lesson<span class="sr-only"> (opens in new window)</span>
+              </a>
+              <p class="text-slate-400 text-sm mt-3">Choose an available time on our booking calendar.</p>
+            </div>
+            <div class="p-6 sm:p-8 min-w-0">
+              <h4 class="font-head font-700 uppercase text-xl text-white mb-2">Lesson Packages</h4>
+              <p class="text-slate-400 text-sm mb-4">More time on the mat, with savings on every lesson.</p>
+              <table class="w-full text-left text-sm text-slate-200 mb-3">
                 <caption class="sr-only">Private lesson packages with Coach Sean or Coach Justin. Each lesson is 60 minutes. Savings are compared with single lessons at $60 each.</caption>
                 <thead class="text-xs uppercase tracking-wide text-slate-400 border-b border-ink-line">
                   <tr><th scope="col" class="py-2 pr-2">Lessons</th><th scope="col" class="py-2 pr-2">Each</th><th scope="col" class="py-2 pr-2">Total</th><th scope="col" class="py-2">Save</th></tr>
                 </thead>
                 <tbody>
-                  <tr class="border-b border-ink-line"><th scope="row" class="py-2 pr-2 font-semibold">1</th><td class="py-2 pr-2">$60</td><td class="py-2 pr-2">$60</td><td class="py-2 text-brand">—</td></tr>
-                  <tr class="border-b border-ink-line"><th scope="row" class="py-2 pr-2 font-semibold">5</th><td class="py-2 pr-2">$55</td><td class="py-2 pr-2">$275</td><td class="py-2 text-brand">$25</td></tr>
-                  <tr class="border-b border-ink-line"><th scope="row" class="py-2 pr-2 font-semibold">10</th><td class="py-2 pr-2">$50</td><td class="py-2 pr-2">$500</td><td class="py-2 text-brand">$100</td></tr>
-                  <tr class="border-b border-ink-line"><th scope="row" class="py-2 pr-2 font-semibold">20</th><td class="py-2 pr-2">$45</td><td class="py-2 pr-2">$900</td><td class="py-2 text-brand">$300</td></tr>
-                  <tr class="border-b border-ink-line"><th scope="row" class="py-2 pr-2 font-semibold">50</th><td class="py-2 pr-2">$40</td><td class="py-2 pr-2">$2,000</td><td class="py-2 text-brand">$1,000</td></tr>
+                  <tr class="border-b border-ink-line"><th scope="row" class="py-3 pr-2 font-semibold">5</th><td class="py-3 pr-2">$55</td><td class="py-3 pr-2">$275</td><td class="py-3 text-brand">$25</td></tr>
+                  <tr class="border-b border-ink-line"><th scope="row" class="py-3 pr-2 font-semibold">10</th><td class="py-3 pr-2">$50</td><td class="py-3 pr-2">$500</td><td class="py-3 text-brand">$100</td></tr>
+                  <tr class="border-b border-ink-line"><th scope="row" class="py-3 pr-2 font-semibold">20</th><td class="py-3 pr-2">$45</td><td class="py-3 pr-2">$900</td><td class="py-3 text-brand">$300</td></tr>
+                  <tr class="border-b border-ink-line"><th scope="row" class="py-3 pr-2 font-semibold">50</th><td class="py-3 pr-2">$40</td><td class="py-3 pr-2">$2,000</td><td class="py-3 text-brand">$1,000</td></tr>
                 </tbody>
               </table>
-              <p class="text-sm text-slate-300 mb-4">For packages, <a href="tel:+17062500186" class="text-brand underline underline-offset-2">call or text <span class="whitespace-nowrap">706-250-0186</span></a>.</p>
-              <a href="https://square.link/u/POL3LM8m" target="_blank" rel="noopener noreferrer"
-                 class="mt-auto inline-flex items-center justify-center gap-2 border border-brand/60 text-brand font-head font-700 uppercase text-sm px-5 py-3 rounded-md hover:bg-brand hover:text-ink transition-colors">
-                Buy a Single Lesson · $60<span class="sr-only"> (opens in new window)</span>
-              </a>
-            </article>
+              <p class="text-slate-400 text-xs mb-4">Every lesson is 60 minutes. Savings compared with $60 single lessons.</p>
+              <p class="text-sm text-slate-300">To arrange a package, <a href="tel:+17062500186" class="text-brand underline underline-offset-2">call or text <span class="whitespace-nowrap">706-250-0186</span></a>.</p>
+            </div>
           </div>
-        </div>
+        </article>
 
         <!-- Discounts -->
         <div class="bg-gradient-to-r from-brand/15 to-brand/5 border border-brand/40 rounded-xl p-6 mb-6 flex flex-col sm:flex-row sm:items-center gap-5">
@@ -2831,7 +2840,7 @@
             link_text: label,
             target_id: href.substring(1)
           });
-        } else if (href === 'https://square.link/u/POL3LM8m') {
+        } else if (href === 'https://calendar.app.google/B3FFmMw5n69Lsn5f6') {
           trackEvent('booking_click', {
             booking_type: 'private_lesson',
             link_location: location,
