@@ -75,7 +75,7 @@ Club facts (address, phone, email, schedule times, prices, coach credentials, ag
 
 ## Calendar links (easy to confuse)
 
-- **Purchase private lessons** → Square checkout `https://square.link/u/POL3LM8m`
+- **Buy a single private lesson** → Square checkout `https://square.link/u/POL3LM8m` ($60 per 60-minute lesson with Coach Sean or Coach Justin). This link covers single lessons only; direct package purchases to call/text `706-250-0186`.
 - **View Live Calendar** → public calendar embed `https://calendar.google.com/calendar/embed?src=backyardbullieswc%40gmail.com&ctz=America/New_York` (collapsible iframe in the Schedule section + an open-in-new-tab link).
 
 These are **different URLs** — don't merge them.
